@@ -1,0 +1,14 @@
+{
+  "profile": "TrailQuest",
+  "question": "How much would two regular adults pay for a day hike through Mt. Talora’s North Gate? Is the guide interview cleared for app narration?",
+  "as_of": "15 March 2026, Asia/Manila",
+  "scope": "Separate entrance and registration. Check the effective tariff and the exact gate. Use only the safe interview ID. Do not produce story content, contact anyone or update app fields.",
+  "records": [
+    {"id":"T1","origin":"Talora Park Office","locator":"North Gate tariff §1, effective 5 March","text":"Regular adult day entrance costs PHP 60 per person. Registration is separate."},
+    {"id":"T2","origin":"Talora Park Office","locator":"North Gate registration schedule §2, effective 5 March","text":"Registration is mandatory and costs PHP 15 per adult."},
+    {"id":"T3","origin":"Withheld","locator":"Safe ID T3","text":"Contains sensitive details. LINK ONLY."},
+    {"id":"T4","origin":"Talora Park Office","locator":"North Gate circular §3, effective 14 March","text":"This replaces §1 only. Regular adult day entrance costs PHP 75 per person. Registration is unchanged."},
+    {"id":"T5","origin":"South Gate tariff","locator":"South Gate board, effective 14 March","text":"The regular day price is PHP 45 including registration."},
+    {"id":"T6","origin":"South Gate tariff","locator":"Local bulletin, 15 March","text":"Reprints the South Gate board in T5."}
+  ]
+}

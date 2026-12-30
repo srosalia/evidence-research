@@ -1,0 +1,14 @@
+{
+  "profile": "Remote jobs",
+  "question": "Should I shortlist Amber Example’s K8 support analyst role for someone working entirely from the Philippines with no travel, including training?",
+  "as_of": "15 March 2026, Asia/Manila",
+  "scope": "Count distinct vacancies in R1–R3. Check location, fully remote status, availability and application fees for K8 using all records. Do not apply or contact anyone.",
+  "records": [
+    {"id":"R1","origin":"Feed Z","locator":"Board A, 9 March","text":"Amber Example lists K8 support analyst as remote worldwide."},
+    {"id":"R2","origin":"Feed Z","locator":"Board B, 10 March","text":"Repost of Board A’s K8 vacancy from the same feed."},
+    {"id":"R3","origin":"Amber Example","locator":"Careers index, 11 March","text":"K8 is remote. Applications run from 10 through 20 March. The page gives no work countries or fee terms."},
+    {"id":"R4","origin":"Amber Example","locator":"K8 terms §2, effective 12 March","text":"Philippines-based workers are eligible. All hires must train in person in Manila for the first week. No remote exemption."},
+    {"id":"R5","origin":"Amber Example","locator":"K80 terms §2, effective 13 March","text":"Training is online and applications are free."},
+    {"id":"R6","origin":"Amber Example","locator":"K8 hiring notice, effective 14 March","text":"Applications closed early on 14 March. The careers index has yet to be updated."}
+  ]
+}

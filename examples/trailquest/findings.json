@@ -1,0 +1,11 @@
+{
+  "method":"Illustrative solution using supplied records. No live lookup or independent review is claimed.",
+  "headline":"Entrance and registration for two adults at North Gate total PHP 180. Keep the interview link-only and withhold narration.",
+  "claims":[
+    {"claim":"Entrance per adult","answer":"PHP 75","rating":"Supported","why":"The new circular replaces the earlier PHP 60 entrance rate.","refs":["T4","T1"]},
+    {"claim":"Registration per adult","answer":"PHP 15","rating":"Supported","why":"The mandatory registration schedule remains in force.","refs":["T2","T4"]},
+    {"claim":"Total for two adults","answer":"PHP 180","rating":"Supported","why":"2 × (PHP 75 + PHP 15). The other package and its reprint cover South Gate.","refs":["T4","T2"],"excluded":["T5","T6"]},
+    {"claim":"Narration rights","answer":"Unknown","rating":"Insufficient","why":"The record is LINK ONLY. No evidence of adaptation rights is available.","refs":["T3"]}
+  ],
+  "challenge":"The entrance changed from PHP 60 to PHP 75. Registration stayed separate, raising the two-person total from PHP 150 to PHP 180. A current itinerary would need a fresh official check. No reuse clearance or community endorsement is inferred."
+}

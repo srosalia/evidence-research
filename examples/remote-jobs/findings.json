@@ -1,0 +1,12 @@
+{
+  "method":"Illustrative solution using supplied records. No live lookup or independent review is claimed.",
+  "headline":"Exclude K8 from the fully remote shortlist. The employer closed applications and requires in-person training.",
+  "claims":[
+    {"claim":"Distinct vacancies in R1–R3","answer":"One","rating":"Supported","why":"All three point to K8. The boards share a feed.","refs":["R1","R2","R3"]},
+    {"claim":"Philippines-based workers eligible","answer":"Yes","rating":"Supported","why":"The employer explicitly includes them.","refs":["R4"]},
+    {"claim":"Fully remote from day one","answer":"No","rating":"Supported","why":"Mandatory training in Manila rules out a no-travel arrangement despite the board label.","refs":["R4","R1"]},
+    {"claim":"Accepting applications","answer":"No","rating":"Supported","why":"The early closure supersedes the index window.","refs":["R6","R3"]},
+    {"claim":"Free application","answer":"Unknown","rating":"Insufficient","why":"The index omits fees. K80 has a different requisition ID, so its waiver cannot settle K8.","refs":["R3"],"excluded":["R5"]}
+  ],
+  "challenge":"The original listing suggests an open, worldwide role. Matching the exact requisition against employer terms and the later closure reverses that impression. If K8 reopens, check its own fee terms and training policy before reconsidering."
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence Research"
+  short_description: "Check claims, trace sources, and surface conflicting evidence"
+  default_prompt: "Use $evidence-research to verify these claims, check for contrary evidence, and give me a concise answer with sources."

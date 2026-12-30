@@ -16,6 +16,14 @@ The refresh command replaces the two chat prompts, four example Markdown files a
 
 All packaged files are UTF-8 text. [.gitattributes](.gitattributes) requests LF checkouts. The build also normalizes line endings, sorts entries and fixes ZIP metadata. Add any new source-only files to `SOURCE_BASE` deliberately. Runtime files are selected through `NATIVE` and `CHAT`. Keep the root license authoritative.
 
+## CI and releases
+
+GitHub Actions runs `tools/check.py` on Python 3.9 and 3.14 for pull requests to `main`, pushes to `main`, new version tags and manual runs. It builds all three ZIPs, tests the extracted portfolio and checks that rebuilding from it produces byte-identical archives. Download the `evidence-research` artifact from a successful package job. After extracting the artifact, run `sha256sum --check SHA256SUMS` or `shasum -a 256 -c SHA256SUMS` in the folder containing the ZIPs.
+
+Pushing a **new** tag matching `vMAJOR.MINOR.PATCH` (three numeric components) triggers publication. Tag the reviewed commit on `main` only when ready to publish. Review the package contents and license copies first. The release job checks that the tag still points to the tested commit and that the commit is in the history of `main`. It publishes the same three ZIPs and `SHA256SUMS` as a GitHub Release with generated notes. Use a new version for corrections.
+
+Only the release job has write permission. Pull requests, branch pushes and manual runs never publish a release. The workflow uses GitHub's built-in token and needs no model credentials.
+
 ## Add a domain
 
 For occasional use, append rules from the [custom profile](skills/evidence-research/references/custom.md) to your question. To ship a permanent profile, follow these steps.

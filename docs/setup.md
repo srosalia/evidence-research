@@ -6,7 +6,7 @@ Pick one route. The portable prompt works in a conversation. Native agent client
 
 | Archive | Extracted folder | Use |
 |---|---|---|
-| `evidence-research-portfolio.zip` | `evidence-research-portfolio/` | Full project, examples and tools. Copy only the nested `skills/evidence-research/` folder for native use. |
+| `evidence-research-portfolio.zip` | `evidence-research-portfolio/` | Includes the skill, chat prompts, examples, tests and tools. The GitHub Actions workflow is available only in the repository. Copy only the nested `skills/evidence-research/` folder for native use. |
 | `evidence-research-skill.zip` | `evidence-research/` | Copy this whole folder to a discovery directory below. |
 | `evidence-research-chat.zip` | `chat/` | Open `evidence-research.md` for the lead. Reserve `reviewer.md` for a separately assigned reviewer. |
 
